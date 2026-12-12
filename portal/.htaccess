@@ -6,3 +6,8 @@ Options -Indexes
   Header set Service-Worker-Allowed "/"
   Header set Cache-Control "no-cache"
 </Files>
+
+# hide dotfiles (.user.ini, .gitignore) and docs
+<FilesMatch "^\.|\.md$">
+  Require all denied
+</FilesMatch>

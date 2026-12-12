@@ -4,8 +4,8 @@ return [
     'app' => [
         'name'        => 'Asset IQ PMS',
         'company'     => 'Battle Cloud Ltd',
-        'pms_url'     => 'http://localhost/assetiq-pms',          // no trailing slash (used in emails/links)
-        'portal_url'  => 'http://localhost/assetiq-portal',
+        'pms_url'     => 'https://assetiq.co.ke/pms',          // no trailing slash (used in emails/links)
+        'portal_url'  => 'https://assetiq.co.ke/portal',
         'base_path'   => null,                                 // null = auto-detect
         'env'         => 'local',                              // local | production
         'timezone'    => 'Africa/Nairobi',

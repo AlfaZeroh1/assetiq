@@ -16,7 +16,7 @@ The tenant and owner side of **Asset IQ**. Residents pay rent and bills by M-Pes
 3. Copy `config/config.sample.php` to `config/config.php` and set:
    - **`db`**: the same database as the PMS.
    - **`app.key`**: exactly the same value as the PMS.
-   - **`uploads.dir`**: the PMS `uploads/` folder. The default `__DIR__ . '/../../assetiq-pms/uploads'` works when both folders sit side by side.
+   - **`uploads.dir`**: the PMS `uploads/` folder. The default `__DIR__ . '/../../pms/uploads'` works when both folders sit side by side.
    - **`app.portal_url` / `app.pms_url`**: the same values as in the PMS config.
 4. Serve over **HTTPS**. Phones only offer to install the app on HTTPS (or localhost).
 
