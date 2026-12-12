@@ -1,0 +1,36 @@
+/* Asset IQ resident portal — shell pieces on top of assetiq.css */
+.r-top { background: #000; color: #fff; }
+.dark .r-top { background: #000; }
+.r-top-btn { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: .5rem; color: #fff; font-size: 1.05rem; }
+.r-top-btn:hover { background: rgb(255 255 255 / .1); }
+.r-nav { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .8rem; border-radius: .45rem; font-size: .88rem; font-weight: 700; color: #d6d3d1; }
+.r-nav i { font-size: .85rem; color: #a8a29e; }
+.r-nav:hover { color: #fff; background: rgb(255 255 255 / .07); }
+.r-nav.is-active { color: #fff; background: #0D98FF; box-shadow: inset 0 -3px 0 #FF7606; }
+.r-nav.is-active i { color: #fff; }
+.r-badge { min-width: 1.2rem; height: 1.2rem; padding: 0 .3rem; border-radius: .3rem; background: #fff; color: #0D98FF; font-size: .68rem; font-weight: 800; display: inline-grid; place-items: center; }
+.r-bottom { background: rgb(var(--ny-surface) / .97); backdrop-filter: blur(12px); border-top: 1px solid rgb(var(--ny-line)); }
+.r-tab { display: flex; flex-direction: column; align-items: center; gap: .22rem; padding: .62rem 0 .55rem; font-size: .66rem; font-weight: 800; letter-spacing: .02em; color: rgb(var(--ny-muted)); text-transform: uppercase; }
+.r-tab i { font-size: 1.12rem; }
+.r-tab.is-active { color: rgb(var(--ny-ink)); }
+.r-tab.is-active i { color: rgb(var(--ny-accent)); }
+.r-pay { display: flex; flex-direction: column; align-items: center; gap: .2rem; padding-bottom: .5rem; font-size: .66rem; font-weight: 800; text-transform: uppercase; color: rgb(var(--ny-ink)); }
+.r-pay span { display: grid; place-items: center; width: 3.6rem; height: 3.6rem; margin-top: -1.6rem; border-radius: 999px; font-size: 1.3rem; color: #fff; background: linear-gradient(145deg, #0D98FF, #0872CC); border: 4px solid rgb(var(--ny-surface)); box-shadow: 0 10px 22px -8px rgb(13 152 255 / .8); }
+.r-pay.is-active span { outline: 2px solid #FF7606; }
+/* balance "ticket": blue signal head + white body */
+.r-ticket { border-radius: .8rem; overflow: hidden; background: rgb(var(--ny-surface)); border: 1px solid rgb(var(--ny-line)); box-shadow: 0 18px 36px -24px rgb(0 0 0 / .45); }
+.r-ticket-head { position: relative; padding: 1.1rem 1.25rem 1.4rem; color: #fff; background-color: #0D98FF; background-image: radial-gradient(380px 200px at 100% 0%, rgb(255 255 255 / .22), transparent 60%), linear-gradient(160deg, rgb(0 0 0 / 0), rgb(0 0 0 / .35)), url("../img/pattern.svg"); background-size: auto, auto, 40px 40px; }
+.r-ticket-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: -7px; height: 14px; background: radial-gradient(circle at 7px 0, transparent 6px, rgb(var(--ny-surface)) 6.5px) -7px 7px / 14px 14px repeat-x; }
+.r-tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .45rem; padding: .85rem .4rem; border-radius: .6rem; background: rgb(var(--ny-surface)); border: 1px solid rgb(var(--ny-line)); text-align: center; font-size: .74rem; font-weight: 800; }
+.r-tile i { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: .5rem; background: #000; color: #fff; font-size: 1rem; box-shadow: inset 0 -3px 0 #0D98FF; }
+.dark .r-tile i { background: rgb(var(--ny-surface2)); }
+.r-section { display: flex; align-items: center; gap: .6rem; margin-bottom: .6rem; }
+.r-section h3 { font-family: "Barlow Condensed", Barlow, sans-serif; font-weight: 800; font-size: 1.05rem; }
+.r-section::before { content: ""; width: 6px; height: 18px; border-radius: 1px; background: linear-gradient(#FF7606 0 35%, #0D98FF 35%); }
+/* legacy names still used by pages */
+.p-hero { position: relative; color: #fff; border-radius: .8rem; overflow: hidden; background: url("../img/watermark.svg") right -10px center / auto 130% no-repeat, radial-gradient(120% 140% at 100% 0%, rgb(13 152 255 / .55), transparent 55%), linear-gradient(140deg, #0b0f15, #000); }
+.p-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: linear-gradient(90deg, #FF7606 0 16%, #0D98FF 16% 100%); }
+.p-card-link { transition: transform .12s ease, border-color .15s ease; } .p-card-link:hover { border-color: rgb(var(--ny-ink) / .4); } .p-card-link:active { transform: scale(.99); }
+.p-chip { display: inline-flex; align-items: center; gap: .35rem; border-radius: .35rem; padding: .25rem .6rem; font-size: .7rem; font-weight: 800; background: #000; color: #fff; }
+.dark .p-chip { background: rgb(var(--ny-surface2)); }
+.p-chip i { color: #FF7606; }
